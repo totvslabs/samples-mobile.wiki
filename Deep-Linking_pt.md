@@ -53,3 +53,9 @@ Os objetos da lista possuem os seguintes parâmetros:
 | `locationCode` | | |
 | `smsSentOnDateTime` | | |
 | `supervisorPersonId` | | `5511900001111` |
+
+- - -
+
+<p align="center">
+[[English|Deep-Linking]]
+</p>
