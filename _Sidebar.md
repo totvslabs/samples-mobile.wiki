@@ -1,5 +1,3 @@
-# Links
-
 ## Home
 
 - [[English|Home]]
