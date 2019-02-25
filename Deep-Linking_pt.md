@@ -38,7 +38,7 @@ deeplinking://clockin
    ?data=%5B%7B%22clockinCoordinates%22%3A%22-25.4364663%2C-49.2360807%22%2C%22clockinDatetime%22%3A%222019-02-12T14%3A11%3A23.170Z%22%2C%22clockinDatetimeStr%22%3A%222019-02-12T12%3A11%3A23.170-02%3A00%22%2C%22clockinMode%22%3A3%2C%22clockinNSRNumber%22%3A0%2C%22deviceCode%22%3A%22d81f43e777a33d29%22%2C%22employeePersonId%22%3A%224444%22%2C%22clockinImage%22%3A%22%22%2C%22locationCode%22%3A%22%22%2C%22smsSentOnDateTime%22%3A%22%22%2C%22supervisorPersonId%22%3A%225541996556219%22%7D%2C%7B%22clockinCoordinates%22%3A%22-25.4364663%2C-49.2360807%22%2C%22clockinDatetime%22%3A%222019-02-12T14%3A11%3A40.188Z%22%2C%22clockinDatetimeStr%22%3A%222019-02-12T12%3A11%3A40.188-02%3A00%22%2C%22clockinMode%22%3A3%2C%22clockinNSRNumber%22%3A0%2C%22deviceCode%22%3A%22d81f43e777a33d29%22%2C%22employeePersonId%22%3A%224545%22%2C%22clockinImage%22%3A%22%22%2C%22locationCode%22%3A%22%22%2C%22smsSentOnDateTime%22%3A%22%22%2C%22supervisorPersonId%22%3A%225541996556219%22%7D%5D
 ```
 
-Os objetos da lista possuem os seguintes parâmetros:
+Os objetos da lista possuem os seguintes parâmetros dentro de `data`:
 
 | Parâmetro | Descrição | Exemplo |
 | - | - | - |
