@@ -40,19 +40,19 @@ deeplinking://clockin
 
 The objects in the list have the following parameters inside `data`:
 
-| Parameter | Description | Example |
-| - | - | - |
-| `clockinCoordinates` | | `{ "lat": 10.0, "long": "10.0", "formatted": "10.0, 10.0" }` |
-| `clockinDatetime` | | `2019-02-12T14:11:23.170Z` |
-| `clockinDatetimeStr` | | `2019-02-12T12:11:23.170-02:00` |
-| `clockinMode` | | `3` |
-| `clockinNSRNumber` | | `0` |
-| `deviceCode` | | `e92b15c954b35f18` |
-| `employeePersonId` | | `11122233344` |
-| `clockinImage` | | |
-| `locationCode` | | |
-| `smsSentOnDateTime` | | |
-| `supervisorPersonId` | | `5511900001111` |
+| Parameter | Example |
+| - | - |
+| `clockinCoordinates` | `{ "lat": 10.0, "long": "10.0", "formatted": "10.0, 10.0" }` |
+| `clockinDatetime` | `"2019-02-12T14:11:23.170Z"` |
+| `clockinDatetimeStr` | `"2019-02-12T12:11:23.170-02:00"` |
+| `clockinMode` | `3` |
+| `clockinNSRNumber` | `0` |
+| `deviceCode` | `"e92b15c954b35f18"` |
+| `employeePersonId` | `"11122233344"` |
+| `clockinImage` | |
+| `locationCode` | |
+| `smsSentOnDateTime` | |
+| `supervisorPersonId` | `"5511900001111"` |
 
 - - -
 
