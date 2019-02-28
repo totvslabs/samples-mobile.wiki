@@ -34,8 +34,7 @@ Procurando atender a todas as plataformas, optamos por não utilizar o retorno c
 deeplinking://clockin
    ?data=<array_of_clock-ins>
 
-deeplinking://clockin
-   ?data=%5B%7B%22clockinCoordinates%22%3A%22-25.4364663%2C-49.2360807%22%2C%22clockinDatetime%22%3A%222019-02-12T14%3A11%3A23.170Z%22%2C%22clockinDatetimeStr%22%3A%222019-02-12T12%3A11%3A23.170-02%3A00%22%2C%22clockinMode%22%3A3%2C%22clockinNSRNumber%22%3A0%2C%22deviceCode%22%3A%22d81f43e777a33d29%22%2C%22employeePersonId%22%3A%224444%22%2C%22clockinImage%22%3A%22%22%2C%22locationCode%22%3A%22%22%2C%22smsSentOnDateTime%22%3A%22%22%2C%22supervisorPersonId%22%3A%225541996556219%22%7D%2C%7B%22clockinCoordinates%22%3A%22-25.4364663%2C-49.2360807%22%2C%22clockinDatetime%22%3A%222019-02-12T14%3A11%3A40.188Z%22%2C%22clockinDatetimeStr%22%3A%222019-02-12T12%3A11%3A40.188-02%3A00%22%2C%22clockinMode%22%3A3%2C%22clockinNSRNumber%22%3A0%2C%22deviceCode%22%3A%22d81f43e777a33d29%22%2C%22employeePersonId%22%3A%224545%22%2C%22clockinImage%22%3A%22%22%2C%22locationCode%22%3A%22%22%2C%22smsSentOnDateTime%22%3A%22%22%2C%22supervisorPersonId%22%3A%225541996556219%22%7D%5D
+deeplinking://clockin?data=%5B%7B"name"%3A"Maria%20Eduarda"%2C"data"%3A%7B"clockinCoordinates"%3A%7B"lat"%3A37.4220129%2C"long"%3A-122.084005%2C"formatted"%3A"37.4220129%2C-122.084005"%7D%2C"clockinDatetime"%3A"2019-02-28T13%3A18%3A35.389Z"%2C"clockinDatetimeStr"%3A"2019-02-28T10%3A18%3A35.389-03%3A00"%2C"clockinMode"%3A3%2C"clockinNSRNumber"%3A0%2C"deviceCode"%3A"f8b7d6adac165d04"%2C"employeePersonId"%3A"8989"%2C"clockinImage"%3A""%2C"locationCode"%3A""%2C"smsSentOnDateTime"%3A""%2C"supervisorPersonId"%3A"furtado.bruno%40totvs.com"%7D%7D%5D
 ```
 
 Os objetos da lista possuem os seguintes parâmetros dentro de `data`:
