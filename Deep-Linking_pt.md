@@ -39,7 +39,7 @@ Os objetos da lista possuem os seguintes parâmetros dentro de `data`:
 
 | Parâmetro | Exemplo |
 | - | - |
-| `clockinCoordinates` | `{ "lat": 10.0, "long": "10.0", "formatted": "10.0, 10.0" }` |
+| `clockinCoordinates` | `"10.0, 10.0"` |
 | `clockinDatetime` | `"2019-02-12T14:11:23.170Z"` |
 | `clockinDatetimeStr` | `"2019-02-12T12:11:23.170-02:00"` |
 | `clockinMode` | `3` |
