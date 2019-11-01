@@ -40,15 +40,15 @@ Os objetos da lista possuem os seguintes parâmetros dentro de `data`:
 | Parâmetro | Exemplo |
 | - | - |
 | `clockinCoordinates` | `"10.0, 10.0"` |
+| `clockinCoordinatesAccuracy` | `"20"` |
 | `clockinDatetime` | `"2019-02-12T14:11:23.170Z"` |
 | `clockinDatetimeStr` | `"2019-02-12T12:11:23.170-02:00"` |
 | `clockinMode` | `3` |
-| `clockinNSRNumber` | `0` |
 | `deviceCode` | `"e92b15c954b35f18"` |
+| `deviceSyncHistoryCode` | `"12345678910"` |
 | `employeePersonId` | `"11122233344"` |
-| `clockinImage` | |
-| `locationCode` | |
-| `smsSentOnDateTime` | |
+| `isAutoDateAndTime` | `"true"` |
+| `isSelfClockin` | `"true"` |
 | `supervisorPersonId` | `"5511900001111"` |
 - - -
 
