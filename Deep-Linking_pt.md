@@ -6,21 +6,23 @@ O formato de envio deve ser por meio de parâmetros de URL pois o Clock-In ofere
 
 ```text
 clockin://login/oauth2
-   ?tenant=linking
+   ?organization=mycompany
+   &environment=headquarters
    &email=user%40mycompany.com
    &password=1a2B3%23
-   &appScheme=linking
+   &appScheme=mycompany
    &appName=My%20App
-   &appIdentifier=ai.carol.linking
+   &appIdentifier=com.mycompany.app
 ```
 
 | Parâmetro | Descrição | Exemplo |
 | - | - | - |
-| `tenant` | O tenant/subdomínio da empresa. | `mycompany` |
+| `organization` | A organização/subdomínio da sua empresa. | `mycompany` |
+| `environment` | Um ambiente da organização. | `headquarters` |
 | `email` | O e-mail do usuário/supervisor. | `user@mycompany.com` |
-| `password` | A senha do usuário/supervisor. | `MyP455w0Rd` |
+| `password` | A senha do usuário/supervisor. | `1a2B3#` |
 | `appScheme` | O scheme do aplicativo utilizado no botão de voltar. | `mycompany` |
-| `appName` | O nome do aplicativo que será apresentado no botão voltar. | `My Company` |
+| `appName` | O nome do aplicativo que será apresentado no botão voltar. | `My App` |
 | `appIdentifier` | O identificador do aplicativo, utilizado caso o usuário exclua e necessite re-instalar. | `com.mycompany.app` |
 
 
