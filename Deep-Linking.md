@@ -6,21 +6,23 @@ The format must be using URL parameters because Clock-In supports iOS, Android a
 
 ```text
 clockin://login/oauth2
-   ?tenant=linking
+   ?organization=mycompany
+   &environment=headquarters
    &email=user%40mycompany.com
    &password=1a2B3%23
-   &appScheme=linking
+   &appScheme=mycompany
    &appName=My%20App
-   &appIdentifier=ai.carol.linking
+   &appIdentifier=com.mycompany.app
 ```
 
 | Parameter | Description | Example |
 | - | - | - |
-| `tenant` | The tenant/subdomain of the company. | `mycompany` |
+| `organization` | The organization/subdomain of the company. | `mycompany` |
+| `environment` | An environment of the organization. | `headquarters` |
 | `email` | The e-mail of the user/supervisor. | `user@mycompany.com` |
-| `password` | The password of the user/supervisor. | `MyP455w0Rd` |
+| `password` | The password of the user/supervisor. | `1a2B3#` |
 | `appScheme` | The app protocol to handle the deep linking events. | `mycompany` |
-| `appName` | The name that is presented to the user on back button. | `My Company` |
+| `appName` | The name that is presented to the user on back button. | `My App` |
 | `appIdentifier` | The app id used to open the store page if the user delete the app. | `com.mycompany.app` |
 
 
